@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Balance Training Bicycle",
+    "brand": "SportsFun",
+    "price_thb": "฿4,314.60",
+    "points": "43 Points"
+  },
+  {
+    "id": 2,
+    "name": "43 Piece dinner Set",
+    "brand": "CoolKidz",
+    "price_thb": "฿465.81",
+    "points": "4 Points"
+  },
+  {
+    "id": 3,
+    "name": "Horses and Unicorns Set",
+    "brand": "CoolKidZ",
+    "price_thb": "฿897.45",
+    "points": "8 Points"
+  },
+  {
+    "id": 4,
+    "name": "Hoppity Ball 26 inch",
+    "brand": "SportsFun",
+    "price_thb": "฿1,077.30",
+    "points": "10 Points"
+  },
+  {
+    "id": 19,
+    "name": "Gourmet Cupcake Maker",
+    "brand": "CoolKidZ",
+    "price_thb": "฿1,437.00",
+    "points": "14 Points"
+  }
+]
